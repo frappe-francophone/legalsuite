@@ -1,0 +1,20 @@
+[project]
+name = "legalsuite"
+authors = [
+    { name = "LSERVICES", email = "de.techbupmls@ls-rdc.com"}
+]
+description = "Legal Suite OHADA is an ERPNext module tailored to the needs of the DRC, particularly by extending functionalities across all other modules. To use it, you must first install ERPNext, HRMS, Healthcare, Education, Drive, and other required apps that will be specified progressively as needs are implemented."
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    # "frappe~=15.0.0" # Installed and managed by bench.
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+# These dependencies are only installed when developer mode is enabled
+[tool.bench.dev-dependencies]
+# package_name = "~=1.1.0"
